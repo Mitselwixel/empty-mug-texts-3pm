@@ -25,7 +25,7 @@ LINE = (
 
 def main() -> None:
     assert 1 <= len(LINE) <= 160, len(LINE)
-    assert "\n" not in LINE
+    assert "\n" not in LINE and LINE == LINE.strip()
     os.makedirs("/output", exist_ok=True)
     path = "/output/entry.txt"
     with open(path, "w", encoding="utf-8") as handle:
